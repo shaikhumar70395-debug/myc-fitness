@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MYC FITNESS | Premium 24/7 Gym</title>
+    <!-- Add FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <h2 style="margin: 0; font-family: var(--font-heading); color: var(--text-main); font-size: 1.8rem; letter-spacing: 2px;">MYC <span class="accent-text">FITNESS</span></h2>
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav id="nav-menu" style="display: flex; align-items: center; gap: 2rem;">
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#programs">Programs</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                </ul>
+                <a href="#join" class="btn nav-btn" style="padding: 0.6rem 1.5rem; font-size: 1.1rem;">Join Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <img src="images/hero.jpg" alt="Gym Background" class="hero-bg">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content reveal">
+            <h1 class="hero-anim" style="font-size: 5rem; margin-bottom: 1rem; line-height: 1.05;">
+                DEFINE YOUR<br>
+                <span class="accent-text" style="font-size: 6rem;">LIMITS</span>
+            </h1>
+            <p class="hero-anim" style="font-size: 1.3rem; color: #b0b0b5; margin-bottom: 2rem; animation-delay: 0.3s;">The Only 24/7 Premium Boutique Gym in Kandivali West.</p>
+            <a href="#programs" class="btn hero-anim" style="font-size: 1.1rem; padding: 1rem 2rem; animation-delay: 0.6s;">Let's Train Now <i class="fas fa-arrow-right" style="margin-left: 10px;"></i></a>
+        </div>
+    </section>
+
+    <!-- ABOUT SNIPPET -->
+    <section id="about" class="container">
+        <div class="about-snippet">
+            <div class="about-text reveal">
+                <h2 class="accent-text">Elevate Your Fitness</h2>
+                <h3>Welcome to MYC FITNESS</h3>
+                <p>Located in Ekta Nagar, Kandivali West, we are a private boutique gym that offers individualized personal training and expert coaching for individuals from all walks of life.</p>
+                <p>We pride ourselves on having the best trainers in the industry that will coach you through all movements, whether you're a beginner or a seasoned pro, and help you crush your goals.</p>
+                <br>
+                <a href="#" class="btn btn-outline">More About Us</a>
+            </div>
+            <div class="about-img reveal">
+                <!-- Fallback to another image if hero_ai_bg isn't available, but we know img1.jpg is -->
+                <img src="images/gym-pics/post-1.jpg" alt="MYC Fitness Interior">
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="container">
+        <div class="text-center reveal">
+            <h2>Why Choose <span class="accent-text">MYC</span></h2>
+            <p>Experience the ultimate training environment.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card reveal" style="--delay: 0.1s;">
+                <div class="feature-icon-wrapper">
+                    <i class="fas fa-clock feature-icon"></i>
+                </div>
+                <h3>24/7 ACCESS</h3>
+                <p>Train on your own schedule. Our facility is open 24 hours a day, 7 days a week, so you never have to miss a workout.</p>
+            </div>
+            <div class="feature-card reveal" style="--delay: 0.2s;">
+                <div class="feature-icon-wrapper">
+                    <i class="fas fa-dumbbell feature-icon"></i>
+                </div>
+                <h3>PREMIUM EQUIPMENT</h3>
+                <p>Get the most out of your workout with our brand new, high-quality machines and free weights designed for all fitness levels.</p>
+            </div>
+            <div class="feature-card reveal" style="--delay: 0.3s;">
+                <div class="feature-icon-wrapper">
+                    <i class="fas fa-user-check feature-icon"></i>
+                </div>
+                <h3>EXPERT TRAINERS</h3>
+                <p>Get the guidance you need. Our friendly, certified personal trainers are here to support you and help you reach your goals safely.</p>
+            </div>
+            <div class="feature-card reveal" style="--delay: 0.4s;">
+                <div class="feature-icon-wrapper">
+                    <i class="fas fa-venus feature-icon"></i>
+                </div>
+                <h3>LADIES BATCHES</h3>
+                <p>We offer dedicated, women-only timings to ensure a comfortable, safe, and private environment for our female members to train.</p>
+            </div>
+            <div class="feature-card reveal" style="--delay: 0.5s;">
+                <div class="feature-icon-wrapper">
+                    <i class="fas fa-snowflake feature-icon"></i>
+                </div>
+                <h3>PREMIUM AMENITIES</h3>
+                <p>Enjoy our fully air-conditioned facility and secure storage to make your workout experience seamless and comfortable.</p>
+            </div>
+            <div class="feature-card reveal" style="--delay: 0.6s;">
+                <div class="feature-icon-wrapper">
+                    <i class="fas fa-hot-tub feature-icon"></i>
+                </div>
+                <h3>STEAM ROOM</h3>
+                <p>Relax and recover after an intense workout in our premium steam room, designed to soothe your muscles and detoxify your body.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROGRAMS CTA -->
+    <section id="programs" class="container">
+        <div class="feature-card reveal" style="text-align: center; max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+            <h2 style="font-size: 3rem; margin-bottom: 15px;">Ready to <span class="accent-text">Transform?</span></h2>
+            <p style="color: #a0a0a5; font-size: 1.1rem; margin-bottom: 30px; max-width: 600px;">
+                Whether you want to build muscle, lose weight, or train with an expert, we have a specialized program designed to push your limits and guarantee results.
+            </p>
+            <a href="programs.html" class="btn">Explore Training Programs</a>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="container">
+        <div class="text-center reveal">
+            <h2>Success <span class="accent-text">Stories</span></h2>
+        </div>
+        <div class="testimonials-carousel">
+            <div class="feature-card reveal" style="--delay: 0.1s; position: relative;">
+                <i class="fab fa-google" style="position: absolute; top: 25px; right: 25px; color: #4285F4; font-size: 24px;"></i>
+                <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                    <div style="width: 45px; height: 45px; border-radius: 50%; background-color: #9c27b0; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem; font-weight: bold;">S</div>
+                    <div>
+                        <h4 style="margin:0; color: #fff;">Shiza Ansari</h4>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <span style="color: #fbbc04; font-size: 0.8rem;"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
+                            <span style="color: #666; font-size: 0.8rem;">5 months ago</span>
+                        </div>
+                    </div>
+                </div>
+                <p style="color: #a0a0a5; font-style: italic;">"Well equipped gym with all the facilities. I am taking personal training from Ayaan Sir and he is very knowledgeable with all the aspects of fitness training. Always motivating to do my best."</p>
+            </div>
+            <div class="feature-card reveal" style="--delay: 0.2s; position: relative;">
+                <i class="fab fa-google" style="position: absolute; top: 25px; right: 25px; color: #4285F4; font-size: 24px;"></i>
+                <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                    <div style="width: 45px; height: 45px; border-radius: 50%; background-color: #0f9d58; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem; font-weight: bold;">M</div>
+                    <div>
+                        <h4 style="margin:0; color: #fff;">Mangesh Nemlekar</h4>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <span style="color: #fbbc04; font-size: 0.8rem;"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
+                            <span style="color: #666; font-size: 0.8rem;">7 months ago</span>
+                        </div>
+                    </div>
+                </div>
+                <p style="color: #a0a0a5; font-style: italic;">"MYC Fitness Nice gym at kandiwali west, my experience was nice. Good equipment and clean gym. Highly recommended. ✨✨✨"</p>
+            </div>
+            <div class="feature-card reveal" style="--delay: 0.3s; position: relative;">
+                <i class="fab fa-google" style="position: absolute; top: 25px; right: 25px; color: #4285F4; font-size: 24px;"></i>
+                <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                    <div style="width: 45px; height: 45px; border-radius: 50%; background-color: #db4437; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem; font-weight: bold;">Y</div>
+                    <div>
+                        <h4 style="margin:0; color: #fff;">YouFit by ABHISHEK</h4>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <span style="color: #fbbc04; font-size: 0.8rem;"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
+                            <span style="color: #666; font-size: 0.8rem;">11 months ago</span>
+                        </div>
+                    </div>
+                </div>
+                <p style="color: #a0a0a5; font-style: italic;">"This is the best gym I've encountered in the Malad West so far. Hats off to the whole MYC Fitness team for doing Great work. If you guys are looking for the gym equipped with the latest machines then MYC Fitness is the place for you."</p>
+            </div>
+        </div>
+        
+        <!-- Mobile Carousel Navigation Arrows -->
+        <div class="carousel-nav">
+            <button class="carousel-btn" id="testi-prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="carousel-btn" id="testi-next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="logo.png" alt="MYC Logo" style="height: 100px; margin-bottom: 20px;">
+                    <p style="font-size: 0.9rem;">The premiere 24/7 boutique gym located in Ekta Nagar, Kandivali West. Build your best self.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul style="color: var(--text-muted);">
+                        <li><i class="fas fa-map-marker-alt" style="color: var(--primary); margin-right: 10px;"></i> Ekta Nagar, Kandivali West</li>
+                        <li><i class="fas fa-phone" style="color: var(--primary); margin-right: 10px;"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope" style="color: var(--primary); margin-right: 10px;"></i> info@mycfitness.com</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 MYC FITNESS. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
