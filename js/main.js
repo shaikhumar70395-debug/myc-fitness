@@ -28,7 +28,12 @@ const revealObserver = new IntersectionObserver(function(entries, observer) {
 
 const reveals = document.querySelectorAll('.reveal');
 reveals.forEach(reveal => {
-    revealObserver.observe(reveal);
+    // Check if element is already in viewport on load
+    if (reveal.getBoundingClientRect().top < window.innerHeight) {
+        reveal.classList.add('active');
+    } else {
+        revealObserver.observe(reveal);
+    }
 });
 
 // Mobile Menu Toggle
