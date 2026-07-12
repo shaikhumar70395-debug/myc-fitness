@@ -6,7 +6,7 @@
     <title>MYC FITNESS | Premium 24/7 Gym</title>
     <!-- Add FontAwesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body>
 
@@ -34,15 +34,20 @@
 
     <!-- HERO SECTION -->
     <section id="home" class="hero">
-        <img src="images/hero.jpg" alt="Gym Background" class="hero-bg">
+        <picture>
+            <source media="(max-width: 768px)" srcset="images/hero_mobile_final.png">
+            <img src="images/hero_desktop_final.png" alt="MYC Fitness Hero" class="hero-bg">
+        </picture>
         <div class="hero-overlay"></div>
-        <div class="container hero-content reveal">
-            <h1 class="hero-anim" style="font-size: 5rem; margin-bottom: 1rem; line-height: 1.05;">
-                DEFINE YOUR<br>
-                <span class="accent-text" style="font-size: 6rem;">LIMITS</span>
-            </h1>
-            <p class="hero-anim" style="font-size: 1.3rem; color: #b0b0b5; margin-bottom: 2rem; animation-delay: 0.3s;">The Only 24/7 Premium Boutique Gym in Kandivali West.</p>
-            <a href="#programs" class="btn hero-anim" style="font-size: 1.1rem; padding: 1rem 2rem; animation-delay: 0.6s;">Let's Train Now <i class="fas fa-arrow-right" style="margin-left: 10px;"></i></a>
+        <div class="container reveal">
+            <div class="hero-content">
+                <h1 class="hero-anim">
+                    DEFINE YOUR<br>
+                    <span class="accent-text">LIMITS</span>
+                </h1>
+                <p class="hero-anim subtitle">The Only 24/7 Premium Boutique Gym<br>in Kandivali West.</p>
+                <a href="#programs" class="hero-btn hero-anim">LET'S TRAIN NOW <i class="fas fa-arrow-right"></i></a>
+            </div>
         </div>
     </section>
 
