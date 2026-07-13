@@ -454,13 +454,14 @@ header.scrolled {
 }
 
 .testimonial-card::before {
-    content: '"';
+    content: '\201C';
     position: absolute;
-    top: -20px;
-    left: 20px;
-    font-size: 12rem;
+    top: 10px;
+    right: 20px;
+    left: auto;
+    font-size: 8rem;
     font-family: var(--font-heading);
-    color: rgba(255, 255, 255, 0.03);
+    color: rgba(255, 255, 255, 0.04);
     line-height: 1;
     z-index: 0;
 }
@@ -515,6 +516,7 @@ header.scrolled {
 .testimonial-stars span {
     color: var(--text-muted);
     font-size: 0.8rem;
+    white-space: nowrap;
 }
 
 .testimonial-text {
@@ -529,10 +531,10 @@ header.scrolled {
 
 .testimonial-brand {
     position: absolute;
-    top: 30px;
-    right: 30px;
+    top: 20px;
+    right: 20px;
     color: rgba(255, 255, 255, 0.1);
-    font-size: 24px;
+    font-size: 20px;
     transition: var(--transition);
 }
 
@@ -807,7 +809,7 @@ footer {
     .testimonials-carousel .testimonial-card {
         flex: 0 0 calc(100% - 2 * var(--space-md)); /* Takes full width minus margins to peek next card */
         scroll-snap-align: start;
-        padding: 2rem 1.5rem;
+        padding: 1.5rem;
     }
     
     /* Responsive Hero */
@@ -818,11 +820,11 @@ footer {
     }
     
     .hero h1 {
-        font-size: 3rem !important;
+        font-size: clamp(2rem, 8vw, 3rem) !important;
         margin-bottom: 0.5rem;
     }
     .hero h1 .accent-text {
-        font-size: 3.5rem !important;
+        font-size: clamp(2.5rem, 10vw, 3.5rem) !important;
     }
     .hero p.subtitle {
         font-size: 1.1rem !important;
@@ -927,10 +929,16 @@ footer {
         grid-template-columns: 1fr; /* Stack everything on very small screens */
     }
     .hero h1 {
-        font-size: 2.5rem !important;
+        font-size: 2.2rem !important;
     }
     .hero h1 .accent-text {
-        font-size: 2.8rem !important;
+        font-size: 2.5rem !important;
+    }
+    h2 {
+        font-size: 1.8rem !important;
+    }
+    footer {
+        padding-bottom: 80px;
     }
     .hero p.subtitle {
         font-size: 1rem !important;
